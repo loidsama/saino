@@ -204,5 +204,3 @@ npm.cmd --prefix frontend run build
 - 默认直接运行单元测试、LangGraph 报告回归测试（`tests/test_langgraph_regression.py`）、本地 Streamable HTTP MCP 集成测试（`tests/test_mcp_integration.py`）以及模型凭据生命周期与隐私零残留测试（`tests/test_credential_lifecycle_and_privacy.py`，含无头浏览器 UI E2E 验证）。
 - 标记了 `real_llm_required` 的真实外部云端冒烟测试默认跳过；仅在显式配置真实凭据并设置 `RUN_REAL_LLM_TESTS=1` 时执行。
 - 命令行基线对比与评测脚本说明见 [baselines/README.md](baselines/README.md)。
-#   s a i n o  
- 
