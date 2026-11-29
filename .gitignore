@@ -1,0 +1,62 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Node / Frontend
+node_modules/
+**/node_modules/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# IDE files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Build / dist
+build/
+dist/
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Temp & local test artifacts
+tmp/
+temp/
+*.tmp
+tmp_docx_upload_test.docx
+test_artifacts/
+
+# SQLite databases
+*.db
+*.db-shm
+*.db-wal
+*.db-journal
+*.sqlite
+*.sqlite3
+
+# Local raw/cached/exported data (keep README)
+data/*
+!data/README.md
+
+# Generated reports and evaluations may contain user queries and document excerpts
+/baselines/outputs/*
+!/baselines/outputs/direct_doubao_template.json
+/experiments/results/*
